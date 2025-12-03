@@ -22,6 +22,7 @@ public class LoginTest extends BaseTest {
         login.enterUsername("Admin");
         login.enterPassword("admin123");
         login.clickLogin();
+        System.out.println("Executed scripts");
         teardown();
     }
 }
